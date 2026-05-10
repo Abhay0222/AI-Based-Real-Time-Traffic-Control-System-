@@ -19,7 +19,12 @@ An intelligent, adaptive traffic signal management system that uses **YOLOv8 dee
 - [Troubleshooting](#troubleshooting)
 
 ---
-
+## Screenshots
+![image alt](https://github.com/Abhay0222/AI-Based-Real-Time-Traffic-Control-System-/blob/main/Screenshot/Screenshot%20(496).png)
+![image alt](https://github.com/Abhay0222/AI-Based-Real-Time-Traffic-Control-System-/blob/main/Screenshot/Screenshot%20(498).png)
+![image alt](https://github.com/Abhay0222/AI-Based-Real-Time-Traffic-Control-System-/blob/main/Screenshot/Screenshot%20(493).png)
+![image alt](https://github.com/Abhay0222/AI-Based-Real-Time-Traffic-Control-System-/blob/main/Screenshot/Screenshot%20(499).png)
+![image alt](https://github.com/Abhay0222/AI-Based-Real-Time-Traffic-Control-System-/blob/2dfec08a2a78abe7782e08604b08413daa59c891/Screenshot/Screenshot%20(500).png)
 ## 📖 Overview
 
 This project implements a **4-lane AI-powered traffic control system** for a standard road intersection. Instead of fixed-timer signals, the system:
